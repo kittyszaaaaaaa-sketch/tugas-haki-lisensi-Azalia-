@@ -21,7 +21,7 @@ Seluruh hak cipta dilindungi undang-undang.
 ○ Nama Brand: Temara Coffe
 ○ Logo & Elemen Visual: Logo ikon mesin kasir minimalis modern, menggunakan
 kombinasi warna coklat tua dan latar belakang cream.
-<img src ="temaracoffe.jpg">
+<img src ="imagep.jpeg">
 
 Fungsi Perlindungan: Mencegah pihak lain meniru atau menggunakan desain ikon
 mesin kasir dan kombinasi warna tersebut untuk produk aplikasi kasir sejenis tanpa
