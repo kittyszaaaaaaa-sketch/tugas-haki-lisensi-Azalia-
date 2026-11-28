@@ -1,6 +1,6 @@
 # tugas-haki-lisensi-Azalia
 
-<b>A. Identitas Produk Perangkat Lunak<\b>
+<b>A. Identitas Produk Perangkat Lunak </b>
 1. Nama Aplikasi / Software: Temara Coffee
 2. Kategori Produk: Aplikasi Kasir & Manajemen Transaksi Toko Kopi Berbasis Web
 3. Deskripsi Singkat Fungsi Aplikasi:
@@ -9,7 +9,7 @@ operasional toko kopi dalam mencatat transaksi pesanan menu dan merekap laporan
 penjualan harian secara otomatis
 
 
-<b>B. Analisis Perlindungan HAKI Produk<\b>
+<b>B. Analisis Perlindungan HAKI Produk</b>
 1. Hak Cipta (Copyright):
 ○ Objek Yang Dilindungi:
 a. Kode sumber (source code) bagian frontend dan backend aplikasi kasir.
@@ -21,7 +21,7 @@ Seluruh hak cipta dilindungi undang-undang.
 ○ Nama Brand: Temara Coffe
 ○ Logo & Elemen Visual: Logo ikon mesin kasir minimalis modern, menggunakan
 kombinasi warna coklat tua dan latar belakang cream.
-<img src ="imagep.jpeg">
+<img src ="images.jpeg">
 
 Fungsi Perlindungan: Mencegah pihak lain meniru atau menggunakan desain ikon
 mesin kasir dan kombinasi warna tersebut untuk produk aplikasi kasir sejenis tanpa
